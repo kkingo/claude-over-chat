@@ -1,5 +1,5 @@
 {
-  "name": "telegram-claude-bridge",
+  "name": "claude-over-chat",
   "version": "1.0.0",
   "description": "Bridge between Telegram Bot and local Claude Code CLI",
   "type": "module",

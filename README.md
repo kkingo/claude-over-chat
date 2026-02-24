@@ -1,4 +1,4 @@
-# Telegram Claude Bridge
+# Claude Over Chat
 
 A lightweight bridge that connects Telegram Bot to a local Claude Code CLI, allowing you to remotely control Claude Code through Telegram messages.
 
